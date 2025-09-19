@@ -1,0 +1,23 @@
+# requirements.txt
+
+# Streamlit
+streamlit
+
+# LangChain Core and Community
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# LangChain Integrations
+langchain-google-genai
+langchain-cohere
+
+# Document Loaders & Vector Stores
+pypdf
+chromadb
+
+# Google API & Authentication
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
