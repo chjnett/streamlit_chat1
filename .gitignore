@@ -1,0 +1,18 @@
+# 파이썬 가상환경 폴더
+.venv/
+
+# 민감한 인증서 파일 (절대 깃허브에 올리면 안 됩니다)
+credentials.json
+token.json
+
+# 스트림릿 로컬 secrets 파일
+.streamlit/secrets.toml
+
+# 파이썬 컴파일 및 캐시 파일
+__pycache__/
+*.pyc
+*.pyo
+
+# 기타 OS/에디터 설정 파일 (선택사항)
+.DS_Store
+.vscode/
